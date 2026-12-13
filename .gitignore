@@ -1,0 +1,5 @@
+*.kubeconfig
+secrets/*.yaml
+!secrets/*.example.yaml
+.env
+.DS_Store
